@@ -1,4 +1,4 @@
-# Atelier Pratique #15 — Inspection du Trafic TLS/HTTPS sur Android et Contournement du SSL Pinning
+# Lab #15 — Inspection du Trafic TLS/HTTPS sur Android et Contournement du SSL Pinning
 
 **Domaine :** Sécurité Mobile / Pentest Android  
 **Niveau :** Intermédiaire → Avancé  
